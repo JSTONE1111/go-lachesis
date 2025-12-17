@@ -9,7 +9,7 @@ require (
 	github.com/cespare/cp v1.1.1
 	github.com/davecgh/go-spew v1.1.1
 	github.com/deckarep/golang-set v1.7.1
-	github.com/docker/docker v1.13.1
+	github.com/docker/docker v25.0.13+incompatible
 	github.com/emirpasic/gods v1.12.0
 	github.com/ethereum/go-ethereum v1.9.22
 	github.com/evalphobia/logrus_sentry v0.8.2
@@ -32,8 +32,9 @@ require (
 	github.com/tyler-smith/go-bip39 v1.0.2
 	github.com/uber/jaeger-client-go v2.20.1+incompatible
 	github.com/uber/jaeger-lib v2.2.0+incompatible
-	golang.org/x/crypto v0.0.0-20200622213623-75b288015ac9
+	golang.org/x/crypto v0.13.0
 	gopkg.in/urfave/cli.v1 v1.22.1
+	gotest.tools/v3 v3.5.2 // indirect
 )
 
 replace gopkg.in/urfave/cli.v1 => github.com/urfave/cli v1.20.0
